@@ -1,3 +1,7 @@
+# 3.0.1
+
+* Update dependencies
+
 # 3.0.0
 
 * **BREAKING** Drop support for Ruby 3.1 and 3.2
